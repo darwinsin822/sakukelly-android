@@ -82,7 +82,7 @@ A continuación se muestra la evidencia empírica de la ejecución determinista 
 </div>
 
 ## 🤝 Créditos y Reconocimientos
-- **[kota-zo/myspoti](https://github.com/kota-zo/myspoti)**: Proyecto de referencia para la integración nativa del motor de descargas en clientes Android de Spotify.
+
 - **Material Design 3 & Jetpack Compose**: Componentes de interfaz de usuario de Android.
 
 ## 📄 Licencia
