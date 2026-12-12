@@ -62,7 +62,7 @@
 
     const/4 v1, 0x1
 
-    const-string v2, "\u274c Quitar de la lista"
+    const-string v2, "Quitar de la lista"
 
     aput-object v2, v0, v1
 

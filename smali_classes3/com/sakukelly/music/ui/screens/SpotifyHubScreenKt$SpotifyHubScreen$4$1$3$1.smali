@@ -1083,9 +1083,35 @@
 
     const/16 v23, 0xc00
 
-    move-object/from16 v22, p2
+    move-object/from16 v0, p1
 
-    invoke-static/range {v1 .. v25}, Landroidx/compose/material3/TextKt;->Text--4IGK_g(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V
+    invoke-virtual {v0}, Lcom/sakukelly/music/ui/screens/SpotifyService;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Lcom/sakukelly/music/ui/screens/SpotifyService;->getColor-0d7_KjU()J
+
+    move-result-wide v2
+
+    sget-object v0, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    check-cast v0, Landroidx/compose/ui/Modifier;
+
+    const/high16 v4, 0x41c00000    # 24.0f
+
+    invoke-static {v4}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    move-result v4
+
+    invoke-static {v0, v4}, Landroidx/compose/foundation/layout/SizeKt;->size-3ABfNKs(Landroidx/compose/ui/Modifier;F)Landroidx/compose/ui/Modifier;
+
+    move-result-object v4
+
+    const/4 v6, 0x0
+
+    move-object/from16 v5, p2
+
+    invoke-static/range {v1 .. v6}, Lcom/sakukelly/music/ui/components/SakuIconsKt;->SpotifyServiceIcon(Ljava/lang/String;JLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 692
     invoke-static/range {p2 .. p2}, Landroidx/compose/runtime/ComposerKt;->sourceInformationMarkerEnd(Landroidx/compose/runtime/Composer;)V

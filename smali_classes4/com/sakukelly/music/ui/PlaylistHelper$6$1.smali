@@ -54,7 +54,7 @@
 
     const-string v2, "Cerrar"
 
-    const-string v3, "\ud83c\udfb5 "
+    const-string v3, ""
 
     if-eqz v0, :cond_2
 
@@ -218,7 +218,7 @@
     invoke-direct {v3, p0}, Lcom/sakukelly/music/ui/PlaylistHelper$6$1$2;-><init>(Lcom/sakukelly/music/ui/PlaylistHelper$6$1;)V
 
     .line 324
-    const-string v4, "\u2795 A\u00f1adir m\u00e1s"
+    const-string v4, "A\u00f1adir m\u00e1s"
 
     invoke-virtual {v0, v4, v3}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
@@ -283,7 +283,7 @@
     invoke-direct {v3, p0}, Lcom/sakukelly/music/ui/PlaylistHelper$6$1$1;-><init>(Lcom/sakukelly/music/ui/PlaylistHelper$6$1;)V
 
     .line 279
-    const-string v4, "\u2795 A\u00f1adir canciones"
+    const-string v4, "A\u00f1adir canciones"
 
     invoke-virtual {v0, v4, v3}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 

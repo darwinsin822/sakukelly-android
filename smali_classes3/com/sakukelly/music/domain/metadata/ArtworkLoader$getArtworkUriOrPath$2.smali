@@ -382,6 +382,7 @@
 
     invoke-direct {v0}, Landroid/media/MediaMetadataRetriever;-><init>()V
 
+    :try_start_mmr
     .line 50
     iget-object v8, v1, Lcom/sakukelly/music/domain/metadata/ArtworkLoader$getArtworkUriOrPath$2;->$songPath:Ljava/lang/String;
 
@@ -391,9 +392,46 @@
     invoke-virtual {v0}, Landroid/media/MediaMetadataRetriever;->getEmbeddedPicture()[B
 
     move-result-object v8
+    :try_end_mmr
+    .catch Ljava/lang/Throwable; {:try_start_mmr .. :try_end_mmr} :catch_mmr
+    .catchall {:try_start_mmr .. :try_end_mmr} :catchall_mmr
 
     .line 52
+    :try_start_mmr_rel
     invoke-virtual {v0}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_mmr_rel
+    .catch Ljava/lang/Throwable; {:try_start_mmr_rel .. :try_end_mmr_rel} :catch_mmr_rel
+
+    goto :goto_mmr_done
+
+    :catch_mmr_rel
+    goto :goto_mmr_done
+
+    :catch_mmr
+    const/4 v8, 0x0
+
+    :try_start_mmr_rel2
+    invoke-virtual {v0}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_mmr_rel2
+    .catch Ljava/lang/Throwable; {:try_start_mmr_rel2 .. :try_end_mmr_rel2} :catch_mmr_rel2
+
+    goto :goto_mmr_done
+
+    :catch_mmr_rel2
+    goto :goto_mmr_done
+
+    :catchall_mmr
+    move-exception v8
+
+    :try_start_mmr_rel3
+    invoke-virtual {v0}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_mmr_rel3
+    .catch Ljava/lang/Throwable; {:try_start_mmr_rel3 .. :try_end_mmr_rel3} :catch_mmr_rel3
+
+    :catch_mmr_rel3
+    throw v8
+
+    :goto_mmr_done
 
     if-eqz v8, :cond_5
 

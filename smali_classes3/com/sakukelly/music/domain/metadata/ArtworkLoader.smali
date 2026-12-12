@@ -138,6 +138,14 @@
     iput-object v0, p0, Lcom/sakukelly/music/domain/metadata/ArtworkLoader;->memoryCache:Lcom/sakukelly/music/domain/metadata/ArtworkLoader$memoryCache$1;
 
     .line 30
+    sget-object p1, Lcom/sakukelly/music/SakuKellyApp;->Companion:Lcom/sakukelly/music/SakuKellyApp$Companion;
+
+    invoke-virtual {p1}, Lcom/sakukelly/music/SakuKellyApp$Companion;->getOkHttpClient()Lokhttp3/OkHttpClient;
+
+    move-result-object p1
+
+    if-nez p1, :cond_http_ok
+
     new-instance p1, Lokhttp3/OkHttpClient$Builder;
 
     invoke-direct {p1}, Lokhttp3/OkHttpClient$Builder;-><init>()V
@@ -165,6 +173,7 @@
 
     move-result-object p1
 
+    :cond_http_ok
     iput-object p1, p0, Lcom/sakukelly/music/domain/metadata/ArtworkLoader;->httpClient:Lokhttp3/OkHttpClient;
 
     return-void

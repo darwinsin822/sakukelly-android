@@ -1546,7 +1546,7 @@
 
     if-ne v1, v0, :cond_repeat_one
 
-    const-string v0, "\ud83d\udd01 Repetir: Toda la lista"
+    const-string v0, "Repetir: Toda la lista"
 
     goto :goto_repeat_toast
 
@@ -1555,12 +1555,12 @@
 
     if-ne v1, v0, :cond_repeat_off
 
-    const-string v0, "\ud83d\udd02 Repetir: Esta canci\u00f3n en bucle"
+    const-string v0, "Repetir: Esta canci\u00f3n en bucle"
 
     goto :goto_repeat_toast
 
     :cond_repeat_off
-    const-string v0, "\u27a1\ufe0f Modo continuo: Repetici\u00f3n desactivada"
+    const-string v0, "Modo continuo: Repetici\u00f3n desactivada"
 
     :goto_repeat_toast
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
@@ -1844,7 +1844,7 @@
 
     if-lez p1, :cond_jump_rewind
 
-    const-string v0, "\u23e9 Adelantar +10s"
+    const-string v0, "Adelantar +10s"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -1853,7 +1853,7 @@
     :cond_jump_rewind
     if-gez p1, :cond_jump_end
 
-    const-string v0, "\u23ea Retroceder -10s"
+    const-string v0, "Retroceder -10s"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -2570,7 +2570,7 @@
     :cond_next_idx_ok
     invoke-virtual {p0, v0, v3}, Lcom/sakukelly/music/player/PlayerController;->playQueue(Ljava/util/List;I)V
 
-    const-string v0, "\u23ed Siguiente canci\u00f3n"
+    const-string v0, "Siguiente canci\u00f3n"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -2591,7 +2591,7 @@
 
     invoke-virtual {v0}, Landroidx/media3/session/MediaController;->play()V
 
-    const-string v0, "\u23ed Siguiente canci\u00f3n"
+    const-string v0, "Siguiente canci\u00f3n"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -2687,7 +2687,7 @@
     :cond_prev_index_ok
     invoke-virtual {p0, v0, v3}, Lcom/sakukelly/music/player/PlayerController;->playQueue(Ljava/util/List;I)V
 
-    const-string v0, "\u23ee Canci\u00f3n anterior"
+    const-string v0, "Canci\u00f3n anterior"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -2708,7 +2708,7 @@
 
     invoke-virtual {v0}, Landroidx/media3/session/MediaController;->play()V
 
-    const-string v0, "\u23ee Canci\u00f3n anterior"
+    const-string v0, "Canci\u00f3n anterior"
 
     invoke-virtual {p0, v0}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V
 
@@ -2752,12 +2752,12 @@
     :cond_0
     if-eqz v0, :cond_shuffle_off
 
-    const-string v1, "\ud83d\udd00 Modo aleatorio: Activado"
+    const-string v1, "Modo aleatorio: Activado"
 
     goto :goto_shuffle_toast
 
     :cond_shuffle_off
-    const-string v1, "\u27a1\ufe0f Modo continuo: Aleatorio desactivado"
+    const-string v1, "Modo continuo: Aleatorio desactivado"
 
     :goto_shuffle_toast
     invoke-virtual {p0, v1}, Lcom/sakukelly/music/player/PlayerController;->showToast(Ljava/lang/String;)V

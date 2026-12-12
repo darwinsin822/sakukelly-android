@@ -1748,15 +1748,15 @@
     .line 75
     new-array v12, v12, [Ljava/lang/String;
 
-    const-string v13, "\u2728 Para Ti"
+    const-string v13, "Para Ti"
 
     aput-object v13, v12, v2
 
-    const-string v13, "\ud83c\udfb5 Canciones"
+    const-string v13, "Canciones"
 
     aput-object v13, v12, v1
 
-    const-string v13, "\ud83d\udcbf \u00c1lbumes"
+    const-string v13, "\u00c1lbumes"
 
     const/4 v14, 0x2
 
@@ -1764,23 +1764,23 @@
 
     const/4 v13, 0x3
 
-    const-string v16, "\ud83d\udc64 Artistas"
+    const-string v16, "Artistas"
 
     aput-object v16, v12, v13
 
     const/4 v13, 0x4
 
-    const-string v16, "\ud83d\udcc1 Carpetas"
+    const-string v16, "Carpetas"
 
     aput-object v16, v12, v13
 
     const/4 v13, 0x5
 
-    const-string v16, "\ud83d\udfe2 Spotify Hub"
+    const-string v16, "Spotify Hub"
 
     aput-object v16, v12, v13
 
-    const-string v13, "\u2764\ufe0f Favoritas"
+    const-string v13, "Favoritas"
 
     move-object/from16 v16, v15
 

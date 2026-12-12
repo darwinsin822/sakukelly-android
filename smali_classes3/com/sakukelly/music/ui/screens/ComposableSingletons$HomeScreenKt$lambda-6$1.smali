@@ -188,41 +188,29 @@
     const v27, 0x1ffd4
 
     .line 257
-    const-string v3, "\ud83d\udc8e Joyas Olvidadas de tu Biblioteca"
+    const-string v1, "Joyas Olvidadas de tu Biblioteca"
 
-    const-wide/16 v5, 0x0
+    const-string v0, "diamond"
 
-    const/4 v9, 0x0
+    sget-object v2, Landroidx/compose/material3/MaterialTheme;->INSTANCE:Landroidx/compose/material3/MaterialTheme;
 
-    const/4 v11, 0x0
+    sget v3, Landroidx/compose/material3/MaterialTheme;->$stable:I
 
-    const-wide/16 v12, 0x0
+    move-object/from16 v5, p2
 
-    const/4 v14, 0x0
+    invoke-virtual {v2, v5, v3}, Landroidx/compose/material3/MaterialTheme;->getColorScheme(Landroidx/compose/runtime/Composer;I)Landroidx/compose/material3/ColorScheme;
 
-    const/4 v0, 0x0
+    move-result-object v2
 
-    move-object v15, v0
+    invoke-virtual {v2}, Landroidx/compose/material3/ColorScheme;->getPrimary-0d7_KjU()J
 
-    const-wide/16 v16, 0x0
+    move-result-wide v2
 
-    const/16 v18, 0x0
+    const/16 v4, 0x10
 
-    const/16 v19, 0x0
+    const/4 v6, 0x0
 
-    const/16 v20, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v22, 0x0
-
-    const/16 v23, 0x0
-
-    const v25, 0x30c36
-
-    move-object/from16 v24, p2
-
-    invoke-static/range {v3 .. v27}, Landroidx/compose/material3/TextKt;->Text--4IGK_g(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V
+    invoke-static/range {v0 .. v6}, Lcom/sakukelly/music/ui/components/SakuIconsKt;->IconSectionHeader(Ljava/lang/String;Ljava/lang/String;JILandroidx/compose/runtime/Composer;I)V
 
     :goto_1
     return-void

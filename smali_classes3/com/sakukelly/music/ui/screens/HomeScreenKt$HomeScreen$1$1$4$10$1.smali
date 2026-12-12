@@ -925,7 +925,7 @@
     const v24, 0x1f9f2
 
     .line 658
-    const-string v0, "Marca canciones con el coraz\u00f3n \u2764\ufe0f en cualquier pantalla para tener acceso r\u00e1pido e instant\u00e1neo a tu m\u00fasica preferida."
+    const-string v0, "Toca el icono de favorito en cualquier pantalla para tener acceso r\u00e1pido e instant\u00e1neo a tu m\u00fasica preferida."
 
     const/4 v1, 0x0
 

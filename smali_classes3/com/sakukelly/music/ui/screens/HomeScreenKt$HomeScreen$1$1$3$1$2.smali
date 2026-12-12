@@ -200,46 +200,17 @@
     move-wide v3, v1
 
     .line 209
-    iget-object v1, v0, Lcom/sakukelly/music/ui/screens/HomeScreenKt$HomeScreen$1$1$3$1$2;->$title:Ljava/lang/String;
+    iget v1, v0, Lcom/sakukelly/music/ui/screens/HomeScreenKt$HomeScreen$1$1$3$1$2;->$index:I
 
-    const/16 v24, 0x0
-
-    const v25, 0x1ffd2
-
-    const/4 v2, 0x0
+    iget-object v2, v0, Lcom/sakukelly/music/ui/screens/HomeScreenKt$HomeScreen$1$1$3$1$2;->$title:Ljava/lang/String;
 
     const/4 v7, 0x0
 
-    const/4 v9, 0x0
+    move-object/from16 v5, v22
 
-    const-wide/16 v10, 0x0
+    move-object/from16 v6, p1
 
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    const-wide/16 v14, 0x0
-
-    const/16 v16, 0x0
-
-    const/16 v17, 0x0
-
-    const/16 v18, 0x0
-
-    const/16 v19, 0x0
-
-    const/16 v20, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v23, 0xc00
-
-    move-object/from16 v8, v22
-
-    move-object/from16 v22, p1
-
-    .line 208
-    invoke-static/range {v1 .. v25}, Landroidx/compose/material3/TextKt;->Text--4IGK_g(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V
+    invoke-static/range {v1 .. v7}, Lcom/sakukelly/music/ui/components/SakuIconsKt;->TabLabelWithIcon(ILjava/lang/String;JLandroidx/compose/ui/text/font/FontWeight;Landroidx/compose/runtime/Composer;I)V
 
     :goto_3
     return-void

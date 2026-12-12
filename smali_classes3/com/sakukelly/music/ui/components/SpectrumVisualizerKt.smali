@@ -43,7 +43,23 @@
 .end annotation
 
 
+# static fields
+.field private static final wavePath:Landroidx/compose/ui/graphics/Path;
+
+
 # direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    invoke-static {}, Landroidx/compose/ui/graphics/AndroidPath_androidKt;->Path()Landroidx/compose/ui/graphics/Path;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/sakukelly/music/ui/components/SpectrumVisualizerKt;->wavePath:Landroidx/compose/ui/graphics/Path;
+
+    return-void
+.end method
+
 .method public static synthetic $r8$lambda$YoVJdK3cA79hIoDQWOJmigkG8IA(IZLandroidx/compose/ui/graphics/Brush;JI[FLandroidx/compose/runtime/State;Landroidx/compose/ui/graphics/drawscope/DrawScope;)Lkotlin/Unit;
     .locals 0
 
@@ -1342,9 +1358,9 @@
     move-object v2, v15
 
     .line 65
-    invoke-static {}, Landroidx/compose/ui/graphics/AndroidPath_androidKt;->Path()Landroidx/compose/ui/graphics/Path;
+    sget-object v1, Lcom/sakukelly/music/ui/components/SpectrumVisualizerKt;->wavePath:Landroidx/compose/ui/graphics/Path;
 
-    move-result-object v1
+    invoke-interface {v1}, Landroidx/compose/ui/graphics/Path;->reset()V
 
     div-float v0, v17, v19
 

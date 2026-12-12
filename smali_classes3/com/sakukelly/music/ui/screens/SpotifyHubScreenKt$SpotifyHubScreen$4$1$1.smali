@@ -439,13 +439,29 @@
     const v23, 0x30c06
 
     .line 417
-    const-string v22, "\ud83d\udce5 Descarga tus Listas de Spotify"
+    const-string v1, "Descarga tus Listas de Spotify"
 
-    move-object/from16 v1, v22
+    const-string v0, "download"
 
-    move-object/from16 v22, p2
+    sget-object v2, Landroidx/compose/material3/MaterialTheme;->INSTANCE:Landroidx/compose/material3/MaterialTheme;
 
-    invoke-static/range {v1 .. v25}, Landroidx/compose/material3/TextKt;->Text--4IGK_g(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V
+    sget v3, Landroidx/compose/material3/MaterialTheme;->$stable:I
+
+    move-object/from16 v5, p2
+
+    invoke-virtual {v2, v5, v3}, Landroidx/compose/material3/MaterialTheme;->getColorScheme(Landroidx/compose/runtime/Composer;I)Landroidx/compose/material3/ColorScheme;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroidx/compose/material3/ColorScheme;->getPrimary-0d7_KjU()J
+
+    move-result-wide v2
+
+    const/16 v4, 0x10
+
+    const/4 v6, 0x0
+
+    invoke-static/range {v0 .. v6}, Lcom/sakukelly/music/ui/components/SakuIconsKt;->IconSectionHeader(Ljava/lang/String;Ljava/lang/String;JILandroidx/compose/runtime/Composer;I)V
 
     .line 423
     sget-object v1, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;

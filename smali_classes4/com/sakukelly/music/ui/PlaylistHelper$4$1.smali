@@ -114,7 +114,7 @@
 
     new-instance v6, Ljava/lang/StringBuilder;
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-    const-string v7, "\u2669 "
+    const-string v7, ""
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v6
     invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
@@ -200,7 +200,7 @@
     new-instance v5, Landroid/widget/Button;
     invoke-direct {v5, v2}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    const-string v6, "\u2795  A\u00f1adir canciones de mi biblioteca"
+    const-string v6, "A\u00f1adir canciones de mi biblioteca"
     invoke-virtual {v5, v6}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
     const v6, 0x334b2070
