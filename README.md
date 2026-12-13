@@ -1,12 +1,12 @@
 # 📱 SakuKelly Music para Android (v0.0.30)
 
-[![Descargar APK](https://img.shields.io/badge/Descargar%20APK%20(v0.0.30)-Android%208.0+-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30.apk)
+[![Descargar APK](https://img.shields.io/badge/Descargar%20APK%20(v0.0.30)-Android%208.0+-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30-fixed.apk)
 [![Latest Release](https://img.shields.io/github/v/release/darwinsin822/sakukelly-android?style=for-the-badge&labelColor=0d1117)](https://github.com/darwinsin822/sakukelly-android/releases)
 [![License](https://img.shields.io/github/license/darwinsin822/sakukelly-android?style=for-the-badge&labelColor=0d1117)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android_8.0+_(API_26+)-brightgreen.svg?style=for-the-badge&labelColor=0d1117)](https://github.com/darwinsin822/sakukelly-android)
 
 > 📲 **¿Quieres instalar SakuKelly en tu teléfono?**  
-> 👉 **[Descargar APK v0.0.30 (17.7 MB)](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30.apk)** *(Instalación directa con 1 clic)*
+> 👉 **[Descargar APK v0.0.30 Fixed (18.0 MB)](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30-fixed.apk)** *(Instalación directa con 1 clic)*
 
 ---
 
@@ -18,7 +18,7 @@ Reproductor de música avanzado para dispositivos Android con arquitectura moder
 
 Puedes descargar el archivo APK listo para instalar en tu teléfono móvil con un solo clic:
 
-👉 **[Descargar SakuKelly-v0.0.30.apk Directo](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30.apk)** *(17.7 MB)*  
+👉 **[Descargar SakuKelly-v0.0.30-fixed.apk Directo](https://github.com/darwinsin822/sakukelly-android/releases/latest/download/SakuKelly-v0.0.30-fixed.apk)** *(18.0 MB)*  
 *(O consulta todos los lanzamientos en la [sección de Releases](https://github.com/darwinsin822/sakukelly-android/releases))*
 
 ---
